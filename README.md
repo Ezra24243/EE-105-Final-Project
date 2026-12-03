@@ -1,6 +1,7 @@
 # EE-105-Final-Project
 
 Audio files from https://theremin.music.uiowa.edu/MISpiano.html 
+Dynamic_Gestures from https://github.com/ai-forever/dynamic_gestures/blob/main/readme.md
 
 ## Set-Up and Downloads
 1. Change the jumpers to Module 1 (on board)
