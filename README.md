@@ -34,9 +34,9 @@ Dynamic_Gestures from https://github.com/ai-forever/dynamic_gestures/blob/main/r
 7. Install more HaGRID dependencies (instructions on the README.md from the github site) by typing:
 >`python -m pip install -r requirements.txt`
 8. Also install another one with:
->`python -m pip install pygame pyserial`
-    - `pygame` to play our `.wav` files
-    - `pyserial` to let Arduino communicate to program via serial port
+>`python -m pip install pygame pyserial` <br>
+    - `pygame` to play our `.wav` files <br>
+    - `pyserial` to let Arduino communicate to program via serial port <br>
 9. Run the gestures program
 10. Run the program in the terminal with:
 >`python gesture_piano.py`
