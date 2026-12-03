@@ -31,10 +31,12 @@ Dynamic_Gestures from https://github.com/ai-forever/dynamic_gestures/blob/main/r
 >`conda create -n dynamic_gestures python=3.9 -y`
 6. Go into the environment by typing:
 >`conda activate dynamic_gestures`
-7. Install more HaGRID things (instructions on the README.md from the github site) by typing:
+7. Install more HaGRID dependencies (instructions on the README.md from the github site) by typing:
 >`python -m pip install -r requirements.txt`
 8. Also install another one with:
 >`python -m pip install pygame pyserial`
+    - `pygame` to play our `.wav` files
+    - `pyserial` to let Arduino communicate to program via serial port
 9. Run the gestures program
 10. Run the program in the terminal with:
 >`python gesture_piano.py`
